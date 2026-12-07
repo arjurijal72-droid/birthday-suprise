@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Madam Ji ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0; min-height:100vh;
+ background:linear-gradient(135deg,#200b20,#641b43,#bd557c);
+ color:white;font-family:Georgia,serif;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:25px;
+}
+.card{
+ max-width:480px;width:100%;padding:35px 22px;
+ background:#ffffff16;border:1px solid #ffffff50;
+ border-radius:25px;box-shadow:0 15px 50px #0006;
+}
+.heart{font-size:55px;animation:beat 1s infinite}
+h1{color:#ffd4e5;font-size:34px}
+h2{font-weight:normal;color:#ffe3ed}
+p{font-size:17px;line-height:1.8}
+button{
+ background:#ffb6ce;color:#54132e;border:0;
+ padding:14px 25px;border-radius:30px;
+ font-size:16px;cursor:pointer;margin-top:15px;
+}
+#message{display:none;margin-top:25px}
+@keyframes beat{50%{transform:scale(1.2)}}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="heart">❤️</div>
+ <h1>Happy Birthday, Madam Ji!</h1>
+ <h2>Almost 24, but forever special to me 🎂</h2>
+ <p>
+  Today is all about you.
+  I wish every step you take leads you closer
+  to the dreams you've chosen.
+ </p>
+ <p>May your smile never fade and your heart always stay happy. 🌹</p>
+ <button onclick="document.getElementById('message').style.display='block';this.style.display='none'">
+  Open your little surprise 💌
+ </button>
+ <div id="message">
+  <h2>A little something for you ❤️</h2>
+  <p>
+   You may not know how special you are to me,
+   but I hope this little surprise makes you smile.
+   Keep shining, beautiful. 
+  </p>
+  <p>With love, always. 💗</p>
+  <h2>Yours, ❤️</h2>
+ </div>
+</div>
+</body>
+</html>
